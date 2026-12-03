@@ -520,3 +520,22 @@ footer { background: var(--black); border-top: 1px solid var(--border); }
 
 .activity-card.upcoming { opacity: 0.55; }
 .activity-card.upcoming:hover { border-color: var(--border); }
+
+.qr-modal .modal-content {
+  background: var(--charcoal);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--white);
+}
+.qr-box {
+  background: #fff;
+  padding: 14px;
+  width: fit-content;
+}
+.qr-box img { display: block; max-width: 100%; height: auto; }
+.qr-modal .qr-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+}
