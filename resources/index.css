@@ -522,6 +522,8 @@ footer { background: var(--black); border-top: 1px solid var(--border); }
 .activity-card.upcoming:hover { border-color: var(--border); }
 
 .qr-modal .modal-content {
+  width: fit-content;
+  max-width: 90vw;
   background: var(--charcoal);
   border: 1px solid var(--border);
   border-radius: 0;
